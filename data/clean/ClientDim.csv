@@ -1,0 +1,78 @@
+client_id,client_name,sales_channel,client_email_address,client_phone_number,client_street_name,client_post_code,client_outward_code,client_inward_code,client_city
+C001,Simon Richardson,N/A,swrichardson@gmail.com,N/A,N/A,N/A,N/A,N/A,N/A
+C002,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+C003,N/A,N/A,Acpare@gmail.com,+447802980660,45 CALDERVALE ROAD,SW8 9LY,SW8,9LY,LONDON
+C004,David Feldman,Existing Client,David.m.feldman@outlook.com,N/A,4 HOLBEIN MEWS,SW1W 8NN,SW1W,8NN,LONDON
+C005,GRAHAM  ALLEN ,N/A,armando.kita@albrit.co.uk,N/A,35 CHAPEL LANE MILFORD,GU8 5EU,GU8,5EU,N/A
+C006,TOM COX,N/A,N/A,N/A,52 BRAMFIELD ROAD LONDON,SW11 6RB,SW11,6RB,N/A
+C007,N/A,N/A,florian.alexander.richter@gmail.com,N/A,N/A,N/A,N/A,N/A,N/A
+C008,KATHERINE ,N/A,Katherineandlee@hotmail.com,N/A,45 HAVANA ROAD WIMBLEDON PARK,SW19 8EJ,SW19,8EJ,N/A
+C009,Axel Mathysen Gerst,N/A,Axelamg@hotmail.com,N/A,7A SCHUBERT ROAD,SW15 2QT,SW15,2QT,LONDON
+C010,ELAINE KLANDER,From a Friend,Elaine@klander.com,+44 7957 165393,36 SCHOOL ROAD EAST MOLESEY,KT8 0DN,KT8,0DN,N/A
+C011,TONI Hindhaugh,Existing Client,catherine@parsonsnose.co.uk,N/A,753 FULHAM ROAD,SW6 5UU,SW6,5UU,LONDON
+C012,N/A,N/A,tpk@colesbourne.com,+44 7801 430020,N/A,N/A,N/A,N/A,N/A
+C013,VICTORIA NGUYEN,N/A,victoriakieuanhnguyen@gmail.com,+44 7909 785501,60 EATONS MEWS NORTH,SW1X 8LL,SW1X,8LL,N/A
+C014,MATTHEW ROYLE,Existing Client,Oxberryfulham@gmail.com,N/A,11 CHEPSTOW CLOSE,SW15 2HG,SW15,2HG,PUTNEY
+C015,David Potts,Word Of Mouth,pottsdavid1@sky.com,+447818431519,34 ROTHESAY AVENUE,SW20 8JU,SW20,8JU,.
+C016,KATY,N/A,info@katyellisinteriordesign.com,+44 7896 946015,. 8 HAZLEWOODMEWS LONDON,SW9 9BL,SW9,9BL,N/A
+C017,IMOGEN ,N/A,imogen.watson@btopenworld.com,+44 7766 857638,10A LOUVAINE ROAD,SW11 2AQ,SW11,2AQ,N/A
+C018,KATY ,Existing Client,info@katyellisinteriordesign.com,+447896946015,3 RUSHHILL MEWS,SW11 5NB,SW11,5NB,N/A
+C019,ANNA ( JAN ),Existing Client,Acpare@gmail.com,+44 7802 980660,45 CALDERVALE ROAD,SW8 9LY,SW8,9LY,LONDON
+C020,JAQUELINE TUCKER,Existing Client,Jaqueline.tucker@yahoo.com,+44 7866 101438,25 ELSYNGE ROAD,SW18 2HR,SW18,2HR,N/A
+C021,Signe Hammond,Existing Client,signehammond@gmail.com,N/A,69 RUSHMOLE ROAD,SW15 3LF,SW15,3LF,LONDON
+C022,SIMON,Existing Client,simon.j.robbie@gmail.com,+44 7767 080400,98 SUGDEN ROAD,SW11 5EE,SW11,5EE,N/A
+C023,NICKY ,Existing Client,nickyfry@klander.com,+44 7780 224069,FLAT 2 61 - 69 CHEPSTOW PLACE LONDON,W2 4TS,W2,4TS,N/A
+C024,TANIA HAMILTON,Word Of Mouth,t@tania.style,+44 7770 963366,14 BURLINGTON ROAD,SW6 4NR,SW6,4NR,FULHAM
+C025,serena from parson,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+C026,CATHERINA SANFORD,Word Of Mouth,terrykatesanford@yahoo.co.uk,+44 7926 979669,N/A,N/A,N/A,N/A,N/A
+C027,NAOMI ,Word Of Mouth,N/A,+44 7920 152245,9 BLENHEIM ROAD,NW8 0LU,NW8,0LU,N/A
+C028,kate,Existing Client,N/A,+44 7779 728288,N/A,N/A,N/A,N/A,N/A
+C029,JANE HARROP,Client Neighbour,N/A,+44 7771 985227,11 RODWAY ROAD,SM15 5DN,SM15,5DN,N/A
+C030,TAUSIF ,N/A,Awan.tausif@gmail.com,+44 7435 977656,304 MALDEN ROAD,KT3 6AT,KT3,6AT,N/A
+C031,PETER,From a Friend,PETER_CLUSKYA@yahoo.co.uk,+44 7735 402565,57 QUEENS DRIVE SURBITON,KT5 8PW,KT5,8PW,N/A
+C032,NATASHA STERN ,next door ,nepissina@yahoo.co.uk,+44 7825 832068,17 BEDFORD ROAD,W4 1JD,W4,1JD,N/A
+C033,Madalina Samolia,N/A,madalinasam25@gmail.com,N/A,N/A,N/A,N/A,N/A,N/A
+C034,Nicole Baro,N/A,msnicolebaro@gmail.com,N/A,BAHAY NI NICOLE,W10 6SF,W10,6SF,N/A
+C035,Adhurim Doci,Existing Client,adhurim.doci.uk@gmail.com,+447922916745,SHTËPIA E NOIZY-T,NW3 5LS,NW3,5LS,FLAT 6
+C036,Damian Adamski ,From a Friend,damianadamski.uk@gmail.com,+44 7968 009013,REZYDENCJA DAMIANA PUTNEY HEATH,SW15 4JY,SW15,4JY,N/A
+C037,Angelo Desouza ,From a Friend,angelodesouza2020@gmail.com,+447712594730,23 CLONCURRY STREET,SW6 6DR,SW6,6DR,LONDON
+C038,Harriette Pessoa de Araujo ,Word Of Mouth,harripda@outlook.com,+44 7841 160915,16 PERRYMEAD ST,SW6 3SP,SW6,3SP,N/A
+C039,Damian Adamski,Existing Client,damianadamski.uk@gmail.com,N/A,N/A,N/A,N/A,N/A,N/A
+C040,Adhurim Doci,Existing Client,adhurim.doci.uk@gmail.com,N/A,N/A,N/A,N/A,N/A,N/A
+C041,Nicole Baro,Word Of Mouth,nicolebaro028@gmail.com,N/A,N/A,N/A,N/A,N/A,N/A
+C042,Angelo Desouza,Word Of Mouth,angelodesouza2020@gmail.com,N/A,N/A,N/A,N/A,N/A,N/A
+C043,Madalina Samoila,Word Of Mouth,madalinasam25@gmail.com,N/A,N/A,N/A,N/A,N/A,N/A
+C044,Serena ,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+C045,Gorge ,Existing Client,armando.kita@albrit.co.uk,N/A,N/A,N/A,N/A,N/A,N/A
+C046,TONY HINDHAUGH,Existing Client,tony@parsonsnose.co.uk,+44 7717 750885,N/A,N/A,N/A,N/A,N/A
+C047,LOTTIE DUNNE ,Existing Client,lottie.dunne@hotmail.com,+44 7875 413584,8 DONERAILE STREET,SW6 6EN,SW6,6EN,N/A
+C048,ATTELIA,Word Of Mouth,info@attelia.uk,+44 7360 596948,N/A,N/A,N/A,N/A,N/A
+C049,OLIVER KING,From a Friend,N/A,+44 7968 009013,29 MEDFIELD STREET PUTNEY HEATH,SW15 4JY,SW15,4JY,N/A
+C050,SIVAN EINSTEIN,Existing Client,einstein.sivan@gmail.com,+447922916745,80 FITZJOHN'S AVENUE,NW3 5LS,NW3,5LS,FLAT 6
+C051,Harriet Willis,Industry Referral,harrietannabelle@gmail.com,N/A,79A COLLEGE ROAD,SW19 2BP,SW19,2BP,LONDON
+C052,CIARA ROYLE ,Existing Client,Oxberryfulham@gmail.com,+44 7866 263485,16A EMU ROAD,SW8 3PR,SW8,3PR,N/A
+C053,Catherine Vassalo,Word Of Mouth,N/A,+44 7956 469046,N/A,N/A,N/A,N/A,N/A
+C054,Diana Fleming,From a Friend,flemingdiana@hotmail.com,+447712594730,23 CLONCURRY STREET,SW6 6DR,SW6,6DR,LONDON
+C055,GEORGE FLAT ,N/A,N/A,N/A,19 SILCHESTER ROOD,W10 6SF,W10,6SF,N/A
+C056,Francesca Philips,Existing Client,francesca@francescaphillips.com,+34 687 86 65 24,46 HORTON STREET,W8 4NT,W8,4NT,LONDON
+C057,Martin Browne,Existing Client,martinbrowne17@gmail.com,+44 7462 336832,46 WATERFORD ROAD,SW6 2DR,SW6,2DR,LONDON
+C058,GEORGE CLARKE ,From a Friend,N/A,N/A,15 BEDFORD ROAD,W4 1JD,W4,1JD,N/A
+C059,SIMON ROBBIE,Existing Client,simon.j.robbie@gmail.com,+44 7767 080400,98 SUGDEN ROAD,SW11 5EE,SW11,5EE,N/A
+C060,Kilfree Ltd,Existing Client,david@kilfreeltd.co.uk,+44 7716 797405,15 DEANS ROAD,W7 3QD,W7,3QD,HANWELL
+C061,laura ,Word Of Mouth,Laurajavid@gmail.com,+447545380968,40 STOKENCHURCH STREET,SW6 4SJ,SW6,4SJ,LONDON
+C062,Elizabeth Blue,Word Of Mouth,madalinasam25@gmail.com,+44 7459 834480,00 STREET NAME,SW5 3BU,SW5,3BU,LONDON
+C063,Toni Hindhaugh,Word Of Mouth,catherine@parsonsnose.co.uk,+44 7717 750885,81 EBURY STREET,SW1W 9NP,SW1W,9NP,BELGRAVIA
+C064,PETER SINCLAIR,Existing Client,peter.sinclair3@ntlworld.com,+447921589647,14 ROYSTON COURT HOOK RISE NORTH SURBITON,KT6 7JX,KT6,7JX,N/A
+C065,Anna,Existing Client,Acpare@gmail.com,+44 7802 980660,45 CALDERVALE ROAD,SW8 9LY,SW8,9LY,LONDON
+C066,Kate Bartlett,N/A,katebartlett81@gmail.com,N/A,35 CLONCURRY STREET,SW6 6DR,SW6,6DR,LONDON
+C067,tony hindhaugh,Existing Client,tony@parsonsnose.co.uk,+44 7717 750885,N/A,N/A,N/A,N/A,N/A
+C068,Tom King ,Existing Client,tpk@colesbourne.com,+44 7801 430020,22 ANSTIS STREET,PL15JT,PL1,5JT,PLYMOUTH
+C069,Kendall Bailey,Existing Client,kendall.fitch@gmail.com,+1 404 345 7206,12 DONARELLE STREET,SW6 6EL,SW6,6EL,FULHAM
+C070,Francesca Phillips ,Existing Client,francesca@francescaphillips.com,+34 687 86 65 24,46 HORNTON STREET,W8 4NT,W8,4NT,LONDON
+C071,Rebecca Harper,Word Of Mouth,Rebecca.c.james@hotmail.co.uk,N/A,13 RODWAY ROAD,SW15 5DN,SW15,5DN,LONDON
+C072,Toni Hindhaugh,Word Of Mouth,serena@parsonsnose.co.uk,+44 7717 750885,81 EBURY STREET,SW1W 9NP,SW1W,9NP,BELGRAVIA
+C073,Toni Hindhaugh,Word Of Mouth,catherine@parsonsnose.co.uk,+44 7717 750885,5 HEATHMANS ROAD,SW6 4TJ,SW6,4TJ,FULHAM
+C074,Shabhan,Word Of Mouth,shaban@vitalbs.co.uk,N/A,36 KERSLEY STREET,SW11 4PT,SW11,4PT,LONDON
+C075,Kate Bartlett,Word Of Mouth,katebartlett81@gmail.com,N/A,35 CLONCURRY STREET,SW66DR,SW6,6DR,LONDON
+C076,Lottie Dunne,Word Of Mouth,lottie.dunne@hotmail.com,+44 7875 413584,8 DONERAILE STREET,SW6 6EN,SW6,6EN,LONDON
+C077,Siobhan Mulholland,Word Of Mouth,Mulholland@ndo.co.uk,+44 7788 597402,33 CLONCURRY STREET,SW66DR,SW6,6DR,LONDON
